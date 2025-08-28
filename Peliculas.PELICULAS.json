@@ -1,0 +1,30 @@
+[{
+  "_id": {
+    "$oid": "68afa41fc0b87ca12da9be46"
+  },
+  "titulo": "Inception",
+  "director": "Christopher Nolan",
+  "año": 2010,
+  "genero": "Ciencia Ficción",
+  "calificacion": 9
+},
+{
+  "_id": {
+    "$oid": "68afa435c0b87ca12da9be48"
+  },
+  "titulo": "Titanic",
+  "director": "James Cameron",
+  "año": 1997,
+  "genero": "Romance/Drama",
+  "calificacion": 8
+},
+{
+  "_id": {
+    "$oid": "68afa442c0b87ca12da9be4a"
+  },
+  "titulo": "Avengers: Endgame",
+  "director": "Anthony y Joe Russo",
+  "año": 2019,
+  "genero": "Acción/Superhéroes",
+  "calificacion": 9
+}]
